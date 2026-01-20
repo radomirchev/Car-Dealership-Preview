@@ -1,0 +1,43 @@
+<img src="/assets/Auto%20generated%20image%20for%2023879811-3e4c-47b9-a420-ea6c0e308f02-2d7947a2-b8aa-4d1c-b757-89061406d582.png" alt="" class="login-image" />
+<div class="row-layout login-form-container">
+  <div class="column-layout login-form-layout">
+    <h4 class="content">
+      Login
+    </h4>
+    <div class="column-layout login-inputs">
+      <igx-input-group type="border" class="email-input">
+        <input type="email" [(ngModel)]="value" required="true" igxInput #igxInput />
+        <label igxLabel>Email address</label>
+        @if (igxInput.validity.valueMissing) {
+          <igx-hint>This field is required</igx-hint>
+        }
+      </igx-input-group>
+      <igx-input-group type="border" class="email-input">
+        <input type="password" [(ngModel)]="value1" required="true" igxInput #igxInput1 />
+        <label igxLabel>Password</label>
+        @if (igxInput1.validity.valueMissing) {
+          <igx-hint>This field is required</igx-hint>
+        }
+      </igx-input-group>
+      <div class="row-layout remember-me-forgot">
+        <igx-checkbox labelPosition="after" [(ngModel)]="checked" class="remember-me-checkbox">
+          Remember me
+        </igx-checkbox>
+        <a target="_blank" class="ig-typography__body-2 forgot-password-link">
+          Forgot your password?
+        </a>
+      </div>
+      <button igxButton="contained" type="button" class="sign-in-button">
+        Sign in
+      </button>
+    </div>
+    <div class="row-layout sign-up-footer">
+      <p class="ig-typography__body-2 content">
+        Don't have an account?
+      </p>
+      <a target="_blank" [routerLink]="['/register']" class="ig-typography__body-2 sign-up-link">
+        Sign up
+      </a>
+    </div>
+  </div>
+</div>

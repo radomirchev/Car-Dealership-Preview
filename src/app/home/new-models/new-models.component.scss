@@ -1,0 +1,173 @@
+:host {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 0;
+}
+.row-layout {
+  display: flex;
+}
+.new-models-hero-section {
+  background-color: var(--ig-surface-500);
+  justify-content: center;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 0;
+  position: relative;
+  padding: 48px 32px;
+  min-width: 50px;
+  min-height: 400px;
+  flex-shrink: 0;
+}
+.new-models-hero-inner {
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 32px;
+  position: relative;
+  max-width: 1400px;
+}
+.column-layout {
+  display: flex;
+  flex-direction: column;
+}
+.new-models-hero-content {
+  justify-content: center;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 32px;
+  position: relative;
+  min-width: 320px;
+  flex-grow: 1;
+  flex-basis: 0;
+}
+.new-models-hero-actions {
+  justify-content: flex-start;
+  align-items: flex-start;
+  align-content: flex-start;
+  gap: 16px;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.new-models-hero-buttons {
+  justify-content: flex-start;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 16px;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.featured-new-cars-carousel {
+  margin: 48px 0;
+  min-width: 300px;
+  min-height: 240px;
+}
+.suv-slide-content {
+  justify-content: center;
+  align-items: center;
+  align-content: flex-start;
+  gap: 16px;
+  position: relative;
+  padding: 32px;
+  min-width: 50px;
+  min-height: 50px;
+}
+.image-gallery-section {
+  justify-content: center;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 0;
+  position: relative;
+  padding: 48px 32px;
+  min-width: 50px;
+  min-height: 50px;
+  flex-grow: 1;
+  flex-shrink: 0;
+}
+.image-gallery-inner {
+  justify-content: flex-start;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 32px;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+  max-width: 1400px;
+  flex-grow: 1;
+  flex-basis: 0;
+}
+.gallery-grid {
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  align-items: stretch;
+  align-content: stretch;
+  gap: 24px;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.content {
+  height: max-content;
+  min-width: min-content;
+}
+.hero-engage-text {
+  color: var(--ig-gray-800);
+  height: max-content;
+  min-width: min-content;
+}
+.new-models-hero-image {
+  object-fit: cover;
+  border-radius: 8px;
+  min-width: 200px;
+  min-height: 0;
+  max-height: 350px;
+  flex-grow: 1;
+  flex-basis: 0;
+}
+.suv-image {
+  object-fit: cover;
+  border-radius: 8px;
+  min-width: 0;
+  min-height: 0;
+  flex-shrink: 0;
+}
+.gallery-title {
+  text-align: center;
+  color: var(--ig-gray-900);
+  height: max-content;
+  min-width: min-content;
+}
+.gallery-subtitle {
+  text-align: center;
+  color: var(--ig-gray-800);
+  height: max-content;
+  min-width: min-content;
+}
+.gallery-image-1 {
+  object-fit: cover;
+  min-width: 420px;
+  min-height: 0;
+  flex-grow: 1;
+  flex-basis: 0;
+}
+.suv-slide {
+  justify-content: flex-start;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 20px;
+  position: absolute;
+}
+.configurator-button {
+  --ig-size: var(--ig-size-medium);
+  height: max-content;
+  flex-shrink: 0;
+}

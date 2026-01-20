@@ -1,0 +1,94 @@
+<div class="column-layout contact-page-layout">
+  <h3 class="content">
+    Contact Us
+  </h3>
+  <p class="content">
+    Have questions? We're here to help!
+  </p>
+  <div class="row-layout contact-content">
+    <div class="column-layout contact-form-column">
+      <h5 class="form-title">
+        Send us a message
+      </h5>
+      <igx-input-group type="border" class="user-input">
+        <input type="text" [(ngModel)]="value" required="true" igxInput #igxInput />
+        <label igxLabel>Your Name</label>
+        @if (igxInput.validity.valueMissing) {
+          <igx-hint>This field is required</igx-hint>
+        }
+      </igx-input-group>
+      <igx-input-group type="border" class="user-input">
+        <input type="email" [(ngModel)]="value1" required="true" igxInput #igxInput1 />
+        <label igxLabel>Your Email</label>
+        @if (igxInput1.validity.valueMissing) {
+          <igx-hint>This field is required</igx-hint>
+        }
+      </igx-input-group>
+      <igx-input-group type="border" class="user-input">
+        <input type="text" [(ngModel)]="value2" igxInput />
+        <label igxLabel>Subject</label>
+      </igx-input-group>
+      <igx-input-group type="border" class="user-input">
+        <label igxLabel>Your Message</label>
+        <textarea required="true" igxInput></textarea>
+      </igx-input-group>
+      <igx-checkbox labelPosition="after" [(ngModel)]="checked" class="gdpr-consent-checkbox">
+        I agree to the privacy policy and data retention terms.
+      </igx-checkbox>
+      <button igxButton="contained" type="button" class="send-message-button">
+        Send Message
+      </button>
+    </div>
+    <div class="column-layout contact-form-column">
+      <h5 class="form-title">
+        Our Details
+      </h5>
+      <igx-list class="contact-details-list">
+        <igx-list-item [selected]="this.contactDetailsListSelectedItem != null && this.contactDetailsListSelectedItem === '0'" (click)="contactDetailsListSelectedItem = '0'">
+          <span igxListThumbnail>
+            <igx-avatar shape="circle" class="avatar-g3kwn">
+              <igx-icon>
+                location_on
+              </igx-icon>
+            </igx-avatar>
+          </span>
+          <span igxListLineTitle>Address</span>
+          <span igxListLineSubTitle>123 Car Avenue, Auto City, AC 12345</span>
+        </igx-list-item>
+        <igx-list-item [selected]="this.contactDetailsListSelectedItem != null && this.contactDetailsListSelectedItem === '1'" (click)="contactDetailsListSelectedItem = '1'">
+          <span igxListThumbnail>
+            <igx-avatar shape="circle" class="avatar-g3kwn">
+              <igx-icon>
+                phone
+              </igx-icon>
+            </igx-avatar>
+          </span>
+          <span igxListLineTitle>Phone</span>
+          <span igxListLineSubTitle>+1 800 123 4567</span>
+        </igx-list-item>
+        <igx-list-item [selected]="this.contactDetailsListSelectedItem != null && this.contactDetailsListSelectedItem === '2'" (click)="contactDetailsListSelectedItem = '2'">
+          <span igxListThumbnail>
+            <igx-avatar shape="circle" class="avatar-g3kwn">
+              <igx-icon>
+                email
+              </igx-icon>
+            </igx-avatar>
+          </span>
+          <span igxListLineTitle>Email</span>
+          <span igxListLineSubTitle>support&#64;nordicmotors.com</span>
+        </igx-list-item>
+        <igx-list-item [selected]="this.contactDetailsListSelectedItem != null && this.contactDetailsListSelectedItem === '3'" (click)="contactDetailsListSelectedItem = '3'">
+          <span igxListThumbnail>
+            <igx-avatar shape="circle" class="avatar-g3kwn">
+              <igx-icon>
+                access_time
+              </igx-icon>
+            </igx-avatar>
+          </span>
+          <span igxListLineTitle>Business Hours</span>
+          <span igxListLineSubTitle>Mon-Fri: 9 AM - 6 PM</span>
+        </igx-list-item>
+      </igx-list>
+    </div>
+  </div>
+</div>

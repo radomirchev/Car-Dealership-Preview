@@ -1,0 +1,282 @@
+<div class="row-layout account-page-container">
+  <div class="column-layout account-content-inner">
+    <div class="column-layout account-header">
+      <h4 class="content">
+        My Account
+      </h4>
+      <p class="account-page-subtitle">
+        Manage your profile, preferences, and security settings.
+      </p>
+    </div>
+    <div class="column-layout account-header">
+      <h6 class="content">
+        Profile Information
+      </h6>
+      <igx-accordion [singleBranchExpand]="true" class="profile-accordion">
+        <igx-expansion-panel>
+          <igx-expansion-panel-body>
+            <div class="column-layout email-username-content">
+              <div class="row-layout email-username-inputs">
+                <igx-input-group type="border" class="profile-email-input">
+                  <input type="email" [(ngModel)]="value" igxInput />
+                  <label igxLabel>Email</label>
+                </igx-input-group>
+                <igx-input-group type="border" class="profile-email-input">
+                  <input type="text" [(ngModel)]="value1" igxInput />
+                  <label igxLabel>Username</label>
+                </igx-input-group>
+              </div>
+              <div class="row-layout account-header">
+                <button igxButton="contained" type="button" class="save-email-username-button">
+                  Save Changes
+                </button>
+                <button igxButton="outlined" type="button" class="save-email-username-button">
+                  Cancel
+                </button>
+              </div>
+            </div>
+          </igx-expansion-panel-body>
+          <igx-expansion-panel-header iconPosition="right">
+            <igx-expansion-panel-title>Email &amp; Username</igx-expansion-panel-title>
+            <igx-expansion-panel-description>john.doe&#64;example.com</igx-expansion-panel-description>
+          </igx-expansion-panel-header>
+        </igx-expansion-panel>
+        <igx-expansion-panel>
+          <igx-expansion-panel-body>
+            <div class="column-layout personal-info-content">
+              <div class="row-layout email-username-inputs">
+                <igx-input-group type="border" class="profile-email-input">
+                  <input type="text" [(ngModel)]="value2" igxInput />
+                  <label igxLabel>First Name</label>
+                </igx-input-group>
+                <igx-input-group type="border" class="profile-email-input">
+                  <input type="text" [(ngModel)]="value3" igxInput />
+                  <label igxLabel>Last Name</label>
+                </igx-input-group>
+              </div>
+              <igx-input-group type="border" class="address-input">
+                <input type="text" [(ngModel)]="value4" igxInput />
+                <label igxLabel>Address</label>
+              </igx-input-group>
+              <div class="row-layout email-username-inputs">
+                <igx-input-group type="border" class="city-input">
+                  <input type="text" [(ngModel)]="value5" igxInput />
+                  <label igxLabel>City</label>
+                </igx-input-group>
+                <igx-input-group type="border" class="city-input">
+                  <input type="text" [(ngModel)]="value6" igxInput />
+                  <label igxLabel>State / Province</label>
+                </igx-input-group>
+                <igx-input-group type="border" class="city-input">
+                  <input type="text" [(ngModel)]="value7" igxInput />
+                  <label igxLabel>Zip Code</label>
+                </igx-input-group>
+                <igx-input-group type="border" class="city-input">
+                  <input type="text" [(ngModel)]="value8" igxInput />
+                  <label igxLabel>Country</label>
+                </igx-input-group>
+              </div>
+              <div class="row-layout email-username-inputs">
+                <igx-input-group type="border" class="profile-email-input">
+                  <input type="Tel" igxInput />
+                  <label igxLabel>Phone Number</label>
+                </igx-input-group>
+                <igx-input-group type="border" class="profile-email-input">
+                  <input type="text" [(ngModel)]="value9" igxInput />
+                  <label igxLabel>Website</label>
+                </igx-input-group>
+              </div>
+              <igx-input-group type="border" class="address-input">
+                <input type="text" [(ngModel)]="value10" igxInput />
+                <label igxLabel>Bio</label>
+              </igx-input-group>
+              <div class="row-layout account-header">
+                <button igxButton="contained" type="button" class="save-email-username-button">
+                  Save Changes
+                </button>
+                <button igxButton="outlined" type="button" class="save-email-username-button">
+                  Cancel
+                </button>
+              </div>
+            </div>
+          </igx-expansion-panel-body>
+          <igx-expansion-panel-header iconPosition="right">
+            <igx-expansion-panel-title>Personal Information</igx-expansion-panel-title>
+            <igx-expansion-panel-description>Nordic Motors - Auto City, AC, United States</igx-expansion-panel-description>
+          </igx-expansion-panel-header>
+        </igx-expansion-panel>
+      </igx-accordion>
+    </div>
+    <div class="column-layout account-header">
+      <h6 class="content">
+        Notification Preferences
+      </h6>
+      <igx-accordion [singleBranchExpand]="true" class="profile-accordion">
+        <igx-expansion-panel>
+          <igx-expansion-panel-body>
+            <div class="column-layout email-username-content">
+              <igx-switch class="order-updates-switch">
+                Receive updates on your new car orders and configuration changes.
+              </igx-switch>
+              <igx-switch class="order-updates-switch">
+                Get notified about exclusive deals and promotions on new and used cars.
+              </igx-switch>
+              <igx-switch class="order-updates-switch">
+                Receive reminders for your car's maintenance and service appointments.
+              </igx-switch>
+              <igx-switch class="order-updates-switch">
+                Stay informed about Nordic Motors news, events, and new model releases.
+              </igx-switch>
+            </div>
+          </igx-expansion-panel-body>
+          <igx-expansion-panel-header iconPosition="right">
+            <igx-expansion-panel-title>Email Notifications</igx-expansion-panel-title>
+            <igx-expansion-panel-description>Receive updates via email</igx-expansion-panel-description>
+          </igx-expansion-panel-header>
+        </igx-expansion-panel>
+        <igx-expansion-panel>
+          <igx-expansion-panel-body>
+            <div class="column-layout email-username-content">
+              <igx-switch class="order-updates-switch">
+                Get alerts for important app updates and new features.
+              </igx-switch>
+              <igx-switch class="order-updates-switch">
+                Receive instant alerts for messages from our sales or support team.
+              </igx-switch>
+              <igx-switch class="order-updates-switch">
+                Receive confirmations and reminders for your scheduled test drives.
+              </igx-switch>
+              <igx-switch class="order-updates-switch">
+                Get alerts when new cars matching your preferences are added to our inventory.
+              </igx-switch>
+            </div>
+          </igx-expansion-panel-body>
+          <igx-expansion-panel-header iconPosition="right">
+            <igx-expansion-panel-title>Push Notifications</igx-expansion-panel-title>
+            <igx-expansion-panel-description>Receive notifications on your device</igx-expansion-panel-description>
+          </igx-expansion-panel-header>
+        </igx-expansion-panel>
+      </igx-accordion>
+    </div>
+    <div class="column-layout account-header">
+      <h6 class="content">
+        Security
+      </h6>
+      <igx-accordion [singleBranchExpand]="true" class="profile-accordion">
+        <igx-expansion-panel>
+          <igx-expansion-panel-body>
+            <div class="column-layout email-username-content">
+              <div class="row-layout email-username-inputs">
+                <igx-input-group type="border" class="profile-email-input">
+                  <input type="password" [(ngModel)]="value11" required="true" igxInput #igxInput />
+                  <label igxLabel>Current Password</label>
+                  @if (igxInput.validity.valueMissing) {
+                    <igx-hint>This field is required</igx-hint>
+                  }
+                </igx-input-group>
+                <igx-input-group type="border" class="profile-email-input">
+                  <input type="password" [(ngModel)]="value12" required="true" igxInput #igxInput1 />
+                  <label igxLabel>New Password</label>
+                  @if (igxInput1.validity.valueMissing) {
+                    <igx-hint>This field is required</igx-hint>
+                  }
+                </igx-input-group>
+                <igx-input-group type="border" class="profile-email-input">
+                  <input type="password" [(ngModel)]="value13" required="true" igxInput #igxInput2 />
+                  <label igxLabel>Confirm Password</label>
+                  @if (igxInput2.validity.valueMissing) {
+                    <igx-hint>This field is required</igx-hint>
+                  }
+                </igx-input-group>
+              </div>
+              <p class="ig-typography__body-2 account-page-subtitle">
+                Password must be at least 8 characters long and contain a mix of uppercase, lowercase, numbers, and symbols.
+              </p>
+              <div class="row-layout account-header">
+                <button igxButton="contained" type="button" class="save-email-username-button">
+                  Update Password
+                </button>
+                <button igxButton="outlined" type="button" class="save-email-username-button">
+                  Cancel
+                </button>
+              </div>
+            </div>
+          </igx-expansion-panel-body>
+          <igx-expansion-panel-header iconPosition="right">
+            <igx-expansion-panel-title>Change Password</igx-expansion-panel-title>
+            <igx-expansion-panel-description>Update your account password</igx-expansion-panel-description>
+          </igx-expansion-panel-header>
+        </igx-expansion-panel>
+        <igx-expansion-panel>
+          <igx-expansion-panel-body>
+            <div class="column-layout personal-info-content">
+              <igx-switch class="order-updates-switch">
+                Enable 2FA via authenticator app or SMS.
+              </igx-switch>
+              <div class="column-layout account-header">
+                <p class="ig-typography__subtitle-2 content">
+                  Setup Authenticator App
+                </p>
+                <p class="ig-typography__body-2 account-page-subtitle">
+                  Scan the QR code with your authenticator app to enable 2FA.
+                </p>
+                <div class="row-layout setup-actions">
+                  <button igxButton="contained" type="button" class="save-email-username-button">
+                    Generate QR Code
+                  </button>
+                </div>
+              </div>
+            </div>
+          </igx-expansion-panel-body>
+          <igx-expansion-panel-header iconPosition="right">
+            <igx-expansion-panel-title>Two-Factor Authentication</igx-expansion-panel-title>
+            <igx-expansion-panel-description>Add an extra layer of security to your account</igx-expansion-panel-description>
+          </igx-expansion-panel-header>
+        </igx-expansion-panel>
+        <igx-expansion-panel>
+          <igx-expansion-panel-body>
+            <igx-list class="active-sessions-list">
+              <igx-list-item [selected]="this.activeSessionsListSelectedItem != null && this.activeSessionsListSelectedItem === '0'" (click)="activeSessionsListSelectedItem = '0'">
+                <span igxListThumbnail>
+                  <igx-avatar shape="circle" class="avatar-iypoq">
+                    <igx-icon>
+                      computer
+                    </igx-icon>
+                  </igx-avatar>
+                </span>
+                <span igxListLineTitle>Current Session (Chrome on Windows)</span>
+                <span igxListLineSubTitle>Nordic Motors - Auto City, AC, United States - Active Now</span>
+              </igx-list-item>
+              <igx-list-item [selected]="this.activeSessionsListSelectedItem != null && this.activeSessionsListSelectedItem === '1'" (click)="activeSessionsListSelectedItem = '1'">
+                <span igxListThumbnail>
+                  <igx-avatar shape="circle" class="avatar-iypoq">
+                    <igx-icon>
+                      smartphone
+                    </igx-icon>
+                  </igx-avatar>
+                </span>
+                <span igxListLineTitle>Mobile Device (Safari on iOS)</span>
+                <span igxListLineSubTitle>Nordic Motors - Stockholm, Sweden - Last Active: 2 hours ago</span>
+              </igx-list-item>
+              <igx-list-item [selected]="this.activeSessionsListSelectedItem != null && this.activeSessionsListSelectedItem === '2'" (click)="activeSessionsListSelectedItem = '2'">
+                <span igxListThumbnail>
+                  <igx-avatar shape="circle" class="avatar-iypoq">
+                    <igx-icon>
+                      laptop
+                    </igx-icon>
+                  </igx-avatar>
+                </span>
+                <span igxListLineTitle>Old Session (Firefox on Linux)</span>
+                <span igxListLineSubTitle>Nordic Motors - Berlin, Germany - Last Active: 3 days ago</span>
+              </igx-list-item>
+            </igx-list>
+          </igx-expansion-panel-body>
+          <igx-expansion-panel-header iconPosition="right">
+            <igx-expansion-panel-title>Active Sessions</igx-expansion-panel-title>
+            <igx-expansion-panel-description>Review where you're logged in</igx-expansion-panel-description>
+          </igx-expansion-panel-header>
+        </igx-expansion-panel>
+      </igx-accordion>
+    </div>
+  </div>
+</div>

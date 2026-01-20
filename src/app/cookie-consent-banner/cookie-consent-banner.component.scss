@@ -1,0 +1,14 @@
+:host {
+  height: 100%;
+  padding: 16px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  align-content: flex-start;
+  gap: 16px;
+}
+.cookie-consent-text {
+  height: max-content;
+  min-width: min-content;
+}

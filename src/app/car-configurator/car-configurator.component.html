@@ -1,0 +1,215 @@
+<div class="column-layout configurator-layout">
+  <h3 class="configurator-title">
+    Build Your Nordic Dream Car
+  </h3>
+  <igx-stepper [contentTop]="true" titlePosition="bottom" [linear]="true" class="car-config-steps">
+    <igx-step [isValid]="false">
+      <div igxStepContent class="column-layout step-content">
+        <div class="column-layout model-step-content">
+          <h6 class="content">
+            Choose Your Model
+          </h6>
+          <igx-radio-group alignment="vertical" [(ngModel)]="value" class="user-input">
+            <igx-radio [value]="Explorer" required="true">
+              Nordic Explorer SUV
+            </igx-radio>
+            <igx-radio [value]="Commuter">
+              Urban Commuter Sedan
+            </igx-radio>
+            <igx-radio [value]="Versatile">
+              Versatile Combi
+            </igx-radio>
+          </igx-radio-group>
+          <div class="row-layout model-actions">
+            <button igxButton="contained" type="button" class="model-next-button">
+              Next
+            </button>
+          </div>
+        </div>
+      </div>
+      <p igxStepTitle>Model</p>
+    </igx-step>
+    <igx-step [isValid]="false">
+      <div igxStepContent class="column-layout step-content">
+        <div class="column-layout model-step-content">
+          <h6 class="content">
+            Select Your Trim Level
+          </h6>
+          <igx-radio-group alignment="vertical" [(ngModel)]="value1" class="user-input">
+            <igx-radio [value]="Base" required="true">
+              Base - Standard features
+            </igx-radio>
+            <igx-radio [value]="Plus">
+              Plus - Enhanced comfort and tech
+            </igx-radio>
+            <igx-radio [value]="Pro">
+              Pro - Premium luxury and performance
+            </igx-radio>
+          </igx-radio-group>
+          <div class="row-layout trim-actions">
+            <button igxButton="outlined" type="button" class="model-next-button">
+              Back
+            </button>
+            <button igxButton="contained" type="button" class="model-next-button">
+              Next
+            </button>
+          </div>
+        </div>
+      </div>
+      <p igxStepTitle>Trim</p>
+    </igx-step>
+    <igx-step [isValid]="false">
+      <div igxStepContent class="column-layout step-content">
+        <div class="column-layout model-step-content">
+          <h6 class="content">
+            Choose Your Powertrain
+          </h6>
+          <igx-radio-group alignment="vertical" [(ngModel)]="value2" class="user-input">
+            <igx-radio [value]="Electric" required="true">
+              All-Electric (EV)
+            </igx-radio>
+            <igx-radio [value]="Hybrid">
+              Plug-in Hybrid (PHEV)
+            </igx-radio>
+          </igx-radio-group>
+          <div class="row-layout trim-actions">
+            <button igxButton="outlined" type="button" class="model-next-button">
+              Back
+            </button>
+            <button igxButton="contained" type="button" class="model-next-button">
+              Next
+            </button>
+          </div>
+        </div>
+      </div>
+      <p igxStepTitle>Powertrain</p>
+    </igx-step>
+    <igx-step [isValid]="false">
+      <div igxStepContent class="column-layout step-content">
+        <div class="column-layout model-step-content">
+          <h6 class="content">
+            Select Exterior Color
+          </h6>
+          <igx-radio-group alignment="vertical" [(ngModel)]="value3" class="user-input">
+            <igx-radio [value]="White" required="true">
+              Glacier White
+            </igx-radio>
+            <igx-radio [value]="Grey">
+              Nordic Grey
+            </igx-radio>
+            <igx-radio [value]="Blue">
+              Ocean Blue
+            </igx-radio>
+          </igx-radio-group>
+          <div class="row-layout trim-actions">
+            <button igxButton="outlined" type="button" class="model-next-button">
+              Back
+            </button>
+            <button igxButton="contained" type="button" class="model-next-button">
+              Next
+            </button>
+          </div>
+        </div>
+      </div>
+      <p igxStepTitle>Exterior Color</p>
+    </igx-step>
+    <igx-step [isValid]="false">
+      <div igxStepContent class="column-layout step-content">
+        <div class="column-layout model-step-content">
+          <h6 class="content">
+            Add Packages
+          </h6>
+          <igx-checkbox labelPosition="after" [(ngModel)]="checked" class="user-input">
+            Technology Package
+          </igx-checkbox>
+          <igx-checkbox labelPosition="after" [(ngModel)]="checked1" class="user-input">
+            Sport Package
+          </igx-checkbox>
+          <div class="row-layout trim-actions">
+            <button igxButton="outlined" type="button" class="model-next-button">
+              Back
+            </button>
+            <button igxButton="contained" type="button" class="model-next-button">
+              Next
+            </button>
+          </div>
+        </div>
+      </div>
+      <p igxStepTitle>Packages</p>
+    </igx-step>
+    <igx-step [isValid]="false">
+      <div igxStepContent class="column-layout step-content">
+        <div class="column-layout model-step-content">
+          <h6 class="content">
+            Choose Accessories
+          </h6>
+          <igx-checkbox labelPosition="after" [(ngModel)]="checked2" class="user-input">
+            Roof Rack
+          </igx-checkbox>
+          <igx-checkbox labelPosition="after" [(ngModel)]="checked3" class="user-input">
+            Winter Tires
+          </igx-checkbox>
+          <div class="row-layout trim-actions">
+            <button igxButton="outlined" type="button" class="model-next-button">
+              Back
+            </button>
+            <button igxButton="contained" type="button" class="model-next-button">
+              Next
+            </button>
+          </div>
+        </div>
+      </div>
+      <p igxStepTitle>Accessories</p>
+    </igx-step>
+    <igx-step [isValid]="false">
+      <div igxStepContent class="column-layout step-content">
+        <div class="column-layout model-step-content">
+          <h6 class="content">
+            Financing Options
+          </h6>
+          <igx-radio-group alignment="vertical" [(ngModel)]="value4" class="user-input">
+            <igx-radio [value]="Cash" required="true">
+              Cash Purchase
+            </igx-radio>
+            <igx-radio [value]="Loan">
+              Loan
+            </igx-radio>
+            <igx-radio [value]="Lease">
+              Lease
+            </igx-radio>
+          </igx-radio-group>
+          <div class="row-layout trim-actions">
+            <button igxButton="outlined" type="button" class="model-next-button">
+              Back
+            </button>
+            <button igxButton="contained" type="button" class="model-next-button">
+              Next
+            </button>
+          </div>
+        </div>
+      </div>
+      <p igxStepTitle>Finance</p>
+    </igx-step>
+    <igx-step [isValid]="false">
+      <div igxStepContent class="column-layout step-content">
+        <div class="column-layout model-step-content">
+          <h6 class="content">
+            Your Dream Car Summary
+          </h6>
+          <p class="content">
+            Total Price: $0.00
+          </p>
+          <div class="row-layout trim-actions">
+            <button igxButton="outlined" type="button" class="model-next-button">
+              Back
+            </button>
+            <button igxButton="contained" type="button" class="model-next-button">
+              Complete Order
+            </button>
+          </div>
+        </div>
+      </div>
+      <p igxStepTitle>Summary</p>
+    </igx-step>
+  </igx-stepper>
+</div>

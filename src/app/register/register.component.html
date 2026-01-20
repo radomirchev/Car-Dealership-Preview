@@ -1,0 +1,54 @@
+<img src="/assets/Auto%20generated%20image%20for%20133a5da5-8f80-487e-b5fb-7ec84907de2c-2864b7c1-52a6-4121-8a10-bb704eadd294.png" alt="" class="register-image" />
+<div class="row-layout registration-form-container">
+  <div class="column-layout registration-form-layout">
+    <div class="column-layout registration-header">
+      <h4 class="content">
+        Create Account
+      </h4>
+      <h6 class="content">
+        Join Nordic Motors today!
+      </h6>
+    </div>
+    <div class="column-layout registration-inputs">
+      <igx-input-group type="border" class="full-name-input">
+        <input type="text" [(ngModel)]="value" placeholder="Enter your full name" required="true" igxInput #igxInput />
+        <label igxLabel>Full Name</label>
+        @if (igxInput.validity.valueMissing) {
+          <igx-hint>This field is required</igx-hint>
+        }
+      </igx-input-group>
+      <igx-input-group type="border" class="full-name-input">
+        <input type="email" [(ngModel)]="value1" placeholder="your.email@example.com" required="true" igxInput #igxInput1 />
+        <label igxLabel>Email address</label>
+        @if (igxInput1.validity.valueMissing) {
+          <igx-hint>This field is required</igx-hint>
+        }
+      </igx-input-group>
+      <igx-input-group type="border" class="full-name-input">
+        <input type="password" [(ngModel)]="value2" placeholder="Create a password" required="true" igxInput #igxInput2 />
+        <label igxLabel>Password</label>
+        @if (igxInput2.validity.valueMissing) {
+          <igx-hint>This field is required</igx-hint>
+        }
+      </igx-input-group>
+      <igx-input-group type="border" class="full-name-input">
+        <input type="password" [(ngModel)]="value3" placeholder="Confirm your password" required="true" igxInput #igxInput3 />
+        <label igxLabel>Repeat password</label>
+        @if (igxInput3.validity.valueMissing) {
+          <igx-hint>This field is required</igx-hint>
+        }
+      </igx-input-group>
+      <button igxButton="contained" type="button" class="create-account-button">
+        Create account
+      </button>
+    </div>
+    <div class="row-layout login-footer">
+      <p class="ig-typography__body-2 content">
+        Already have an account?
+      </p>
+      <a target="_blank" [routerLink]="['/login']" class="ig-typography__body-2 login-link">
+        Login
+      </a>
+    </div>
+  </div>
+</div>

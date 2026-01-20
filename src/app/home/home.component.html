@@ -1,0 +1,149 @@
+<igx-navbar class="main-navigation-bar">
+  <igx-navbar-title class="navbar-content">
+    <div [routerLink]="['/home']" class="row-layout navigation-brand">
+      <igx-icon class="car-icon">
+        directions_car
+      </igx-icon>
+      <h6 class="content">
+        Nordic Motors
+      </h6>
+    </div>
+    <button igxButton="flat" type="button" [routerLink]="['/home']" class="home-nav-button">
+      Home
+    </button>
+    <button igxButton="flat" type="button" [routerLink]="['/home/new-models']" class="home-nav-button">
+      New Cars
+    </button>
+    <button igxButton="flat" type="button" [routerLink]="['/home/used-cars']" class="home-nav-button">
+      Used Cars
+    </button>
+    <button igxButton="flat" type="button" [routerLink]="['/offers']" class="home-nav-button">
+      Offers
+    </button>
+    <button igxButton="flat" type="button" [routerLink]="['/contact']" class="home-nav-button">
+      Contact
+    </button>
+  </igx-navbar-title>
+  <igx-select type="border" [(ngModel)]="value" class="locale-switcher">
+    <igx-select-item value="en">
+      EN
+    </igx-select-item>
+    <igx-select-item value="de">
+      DE
+    </igx-select-item>
+    <igx-select-item value="bg">
+      BG
+    </igx-select-item>
+  </igx-select>
+  <button igxIconButton="flat">
+    <igx-icon>
+      dark_mode
+    </igx-icon>
+  </button>
+  <button igxButton="flat" type="button" [routerLink]="['/login']" class="home-nav-button">
+    Login
+  </button>
+  <button igxButton="contained" type="button" [routerLink]="['/register']" class="home-nav-button">
+    Register
+  </button>
+</igx-navbar>
+<div class="row-layout main-content-area">
+  <igx-nav-drawer [isOpen]="true" [pin]="true" width="280px" class="main-navigation-drawer">
+    <ng-template igxDrawer>
+      <div igxDrawerItem [routerLink]="['/home']">
+        <span>Home</span>
+      </div>
+      <div igxDrawerItem [routerLink]="['/home/new-models']"></div>
+      <div igxDrawerItem [routerLink]="['/home/used-cars']">
+        <span>Used Cars</span>
+      </div>
+      <div igxDrawerItem [routerLink]="['/offers']">
+        <span>Offers</span>
+      </div>
+      <div igxDrawerItem [routerLink]="['/contact']">
+        <span>Contact</span>
+      </div>
+      <div igxDrawerItem [routerLink]="['/account']">
+        <span>My Account</span>
+      </div>
+    </ng-template>
+  </igx-nav-drawer>
+  <div class="main-view-container">
+    <router-outlet></router-outlet>
+  </div>
+</div>
+<div class="column-layout main-footer">
+  <div class="row-layout footer-content">
+    <div class="row-layout footer-inner">
+      <div class="column-layout company-info">
+        <div class="row-layout company-logo">
+          <igx-icon class="car-logo-icon">
+            directions_car
+          </igx-icon>
+          <p class="ig-typography__subtitle-2 company-name">
+            Nordic Motors
+          </p>
+        </div>
+        <p class="ig-typography__body-2 content_2">
+          Nordic Motors: Drive Your Dream.
+        </p>
+        <div class="row-layout social-links">
+          <igx-icon family="imx-icon" name="imx-twitter" class="car-logo-icon"></igx-icon>
+          <igx-icon family="imx-icon" name="imx-facebook" class="car-logo-icon"></igx-icon>
+          <igx-icon family="imx-icon" name="imx-instagram" class="car-logo-icon"></igx-icon>
+        </div>
+      </div>
+      <div class="column-layout company-info">
+        <p class="ig-typography__subtitle-2 content">
+          Quick Links
+        </p>
+        <a class="ig-typography__body-2 content_2">
+          About Us
+        </a>
+        <a class="ig-typography__body-2 content_2">
+          Our Fleet
+        </a>
+        <a class="ig-typography__body-2 content_2">
+          Privacy Policy
+        </a>
+        <a class="ig-typography__body-2 content_2">
+          Terms of Service
+        </a>
+      </div>
+      <div class="column-layout company-info">
+        <p class="ig-typography__subtitle-2 content">
+          Contact Us
+        </p>
+        <div class="row-layout customer-support-row">
+          <igx-icon class="mail-icon">
+            mail_outline
+          </igx-icon>
+          <a class="ig-typography__body-2 customer-support-link">
+            support&#64;nordicmotors.com
+          </a>
+        </div>
+        <div class="row-layout customer-support-row">
+          <igx-icon class="mail-icon">
+            phone
+          </igx-icon>
+          <p class="ig-typography__body-2 content_2">
+            +1 800 123 4567
+          </p>
+        </div>
+        <div class="row-layout customer-support-row">
+          <igx-icon class="mail-icon">
+            business
+          </igx-icon>
+          <p class="ig-typography__body-2 content_2">
+            123 Car Avenue, Auto City, AC 12345
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="row-layout copyright-row">
+    <p class="ig-typography__body-2 content_2">
+      © 2024 Nordic Motors - All Rights Reserved
+    </p>
+  </div>
+</div>

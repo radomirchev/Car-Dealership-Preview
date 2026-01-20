@@ -1,0 +1,408 @@
+<div class="row-layout used-cars-hero-section">
+  <div class="row-layout used-cars-hero-inner">
+    <div class="column-layout used-cars-hero-content">
+      <h2 class="content">
+        Quality Used Cars
+      </h2>
+      <h6 class="content">
+        Reliable vehicles, excellent value. Find your next pre-owned car.
+      </h6>
+      <div class="column-layout used-cars-hero-actions">
+        <div class="row-layout used-cars-hero-buttons">
+          <button igxButton="contained" type="button" class="browse-used-button">
+            Browse All Used Cars
+          </button>
+          <button igxButton="outlined" type="button" class="browse-used-button">
+            Value Your Trade
+          </button>
+        </div>
+        <p class="ig-typography__body-2 used-cars-engage-text">
+          Every car meticulously inspected for your peace of mind.
+        </p>
+      </div>
+    </div>
+    <img src="/assets/Auto%20generated%20image%20for%208d5090c1-f533-4cca-a36d-58c276369c65-1b8d8300-c1a6-402e-b36e-77cf1a8d7d81.png" alt="" class="used-cars-hero-image" />
+  </div>
+  <div class="row-layout used-cars-filter-layout">
+    <div class="row-layout used-cars-filter-inner">
+      <div class="column-layout filters-column">
+        <h5 class="content">
+          Filters
+        </h5>
+        <igx-select type="box" class="user-input">
+          <igx-select-item value="any">
+            Any Make
+          </igx-select-item>
+          <igx-select-item value="nordic">
+            Nordic Motors
+          </igx-select-item>
+          <igx-select-item value="volvo">
+            Volvo
+          </igx-select-item>
+          <igx-select-item value="audi">
+            Audi
+          </igx-select-item>
+          <label igxLabel>Make</label>
+        </igx-select>
+        <igx-select type="box" class="user-input">
+          <igx-select-item value="any">
+            Any Model
+          </igx-select-item>
+          <igx-select-item value="explorer">
+            Explorer SUV
+          </igx-select-item>
+          <igx-select-item value="commuter">
+            Commuter Sedan
+          </igx-select-item>
+          <igx-select-item value="v60">
+            Volvo V60
+          </igx-select-item>
+          <label igxLabel>Model</label>
+        </igx-select>
+        <igx-input-group type="box" class="user-input">
+          <input type="number" [ngModel]="value" igxInput (ngModelChange)="value = stringToNumber($event)" />
+          <label igxLabel>Year (min)</label>
+        </igx-input-group>
+        <igx-input-group type="box" class="user-input">
+          <input type="number" [ngModel]="value1" igxInput (ngModelChange)="value1 = stringToNumber($event)" />
+          <label igxLabel>Mileage (max)</label>
+        </igx-input-group>
+        <igx-input-group type="box" class="user-input">
+          <input type="number" [ngModel]="value2" igxInput (ngModelChange)="value2 = stringToNumber($event)" />
+          <label igxLabel>Price (max)</label>
+        </igx-input-group>
+        <igx-select type="box" class="user-input">
+          <igx-select-item value="any">
+            Any Fuel Type
+          </igx-select-item>
+          <igx-select-item value="petrol">
+            Petrol
+          </igx-select-item>
+          <igx-select-item value="diesel">
+            Diesel
+          </igx-select-item>
+          <igx-select-item value="electric">
+            Electric
+          </igx-select-item>
+          <label igxLabel>Fuel Type</label>
+        </igx-select>
+        <igx-select type="box" class="user-input">
+          <igx-select-item value="any">
+            Any Transmission
+          </igx-select-item>
+          <igx-select-item value="automatic">
+            Automatic
+          </igx-select-item>
+          <igx-select-item value="manual">
+            Manual
+          </igx-select-item>
+          <label igxLabel>Transmission</label>
+        </igx-select>
+        <igx-select type="box" class="user-input">
+          <igx-select-item value="any">
+            Any Drivetrain
+          </igx-select-item>
+          <igx-select-item value="fwd">
+            FWD
+          </igx-select-item>
+          <igx-select-item value="rwd">
+            RWD
+          </igx-select-item>
+          <igx-select-item value="awd">
+            AWD
+          </igx-select-item>
+          <label igxLabel>Drivetrain</label>
+        </igx-select>
+        <igx-select type="box" class="user-input">
+          <igx-select-item value="any">
+            Any Body Type
+          </igx-select-item>
+          <igx-select-item value="suv">
+            SUV
+          </igx-select-item>
+          <igx-select-item value="sedan">
+            Sedan
+          </igx-select-item>
+          <igx-select-item value="combi">
+            Combi
+          </igx-select-item>
+          <label igxLabel>Body Type</label>
+        </igx-select>
+        <igx-select type="box" class="user-input">
+          <igx-select-item value="any">
+            Any Color
+          </igx-select-item>
+          <igx-select-item value="white">
+            White
+          </igx-select-item>
+          <igx-select-item value="black">
+            Black
+          </igx-select-item>
+          <igx-select-item value="grey">
+            Grey
+          </igx-select-item>
+          <label igxLabel>Color</label>
+        </igx-select>
+        <igx-input-group type="box" class="user-input">
+          <input type="text" [(ngModel)]="value3" igxInput />
+          <label igxLabel>Location</label>
+        </igx-input-group>
+        <button igxButton="contained" type="button" class="apply-filters-button">
+          Apply Filters
+        </button>
+      </div>
+      <div class="column-layout used-cars-listings">
+        <div class="row-layout sort-options">
+          <p class="ig-typography__body-2 content">
+            Sort by:
+          </p>
+          <igx-select type="box" [(ngModel)]="value4" class="sort-select">
+            <igx-select-item value="newest">
+              Newest
+            </igx-select-item>
+            <igx-select-item value="price-asc">
+              Price (Low to High)
+            </igx-select-item>
+            <igx-select-item value="price-desc">
+              Price (High to Low)
+            </igx-select-item>
+            <igx-select-item value="mileage-asc">
+              Mileage (Low to High)
+            </igx-select-item>
+            <label igxLabel>Label/Placeholder</label>
+          </igx-select>
+        </div>
+        <div class="row-layout used-cars-grid">
+          <igx-card class="used-car-1">
+            <igx-card-media height="200px" class="media-content">
+              <img src="/assets/Auto%20generated%20image%20for%20e0c1808b-70e8-4036-aeb3-ce364a196458-b8167d1b-7850-4129-99c2-97ce9cb8f18a.png" alt="" class="image" />
+            </igx-card-media>
+            <igx-card-header>
+              <h3 igxCardHeaderTitle>
+                Nordic Explorer SUV
+              </h3>
+              <h5 igxCardHeaderSubtitle>
+                2020 Nordic Explorer SUV
+              </h5>
+            </igx-card-header>
+            <igx-card-content class="body-content">
+              <div class="column-layout used-car-1-content">
+                <p class="content">
+                  $28,500
+                </p>
+                <div class="row-layout used-car-1-details">
+                  <igx-icon class="mileage-icon-1">
+                    speed
+                  </igx-icon>
+                  <p class="ig-typography__body-2 content">
+                    55,000 km
+                  </p>
+                </div>
+              </div>
+            </igx-card-content>
+            <igx-card-actions class="actions-content">
+              <ng-container igxStart>
+                <button igxButton="flat" type="button" class="view-details-button-1">
+                  <igx-icon>
+                    info
+                  </igx-icon>
+                  <span>View Details</span>
+                </button>
+              </ng-container>
+            </igx-card-actions>
+          </igx-card>
+          <igx-card class="used-car-1">
+            <igx-card-media height="200px" class="media-content">
+              <img src="/assets/Auto%20generated%20image%20for%203a9e304b-79c2-45ae-a5f9-6ee840b454df-06431a24-d0fb-4c96-bc41-429aee386b87.png" alt="" class="image" />
+            </igx-card-media>
+            <igx-card-header>
+              <h3 igxCardHeaderTitle>
+                Urban Commuter Sedan
+              </h3>
+              <h5 igxCardHeaderSubtitle>
+                2018 Urban Commuter Sedan
+              </h5>
+            </igx-card-header>
+            <igx-card-content class="body-content">
+              <div class="column-layout used-car-1-content">
+                <p class="content">
+                  $19,999
+                </p>
+                <div class="row-layout used-car-1-details">
+                  <igx-icon class="mileage-icon-1">
+                    speed
+                  </igx-icon>
+                  <p class="ig-typography__body-2 content">
+                    72,000 km
+                  </p>
+                </div>
+              </div>
+            </igx-card-content>
+            <igx-card-actions class="actions-content">
+              <ng-container igxStart>
+                <button igxButton="flat" type="button" class="view-details-button-1">
+                  <igx-icon>
+                    info
+                  </igx-icon>
+                  <span>View Details</span>
+                </button>
+              </ng-container>
+            </igx-card-actions>
+          </igx-card>
+          <igx-card class="used-car-1">
+            <igx-card-media height="200px" class="media-content">
+              <img src="/assets/Auto%20generated%20image%20for%2086536aa1-3bfb-4d52-8a16-f4fb8b13c110-ece1819b-22a3-4695-a32e-f95fcb75f09f.png" alt="" class="image" />
+            </igx-card-media>
+            <igx-card-header>
+              <h3 igxCardHeaderTitle>
+                Versatile Combi
+              </h3>
+              <h5 igxCardHeaderSubtitle>
+                2019 Versatile Combi
+              </h5>
+            </igx-card-header>
+            <igx-card-content class="body-content">
+              <div class="column-layout used-car-1-content">
+                <p class="content">
+                  $24,900
+                </p>
+                <div class="row-layout used-car-1-details">
+                  <igx-icon class="mileage-icon-1">
+                    speed
+                  </igx-icon>
+                  <p class="ig-typography__body-2 content">
+                    61,000 km
+                  </p>
+                </div>
+              </div>
+            </igx-card-content>
+            <igx-card-actions class="actions-content">
+              <ng-container igxStart>
+                <button igxButton="flat" type="button" class="view-details-button-1">
+                  <igx-icon>
+                    info
+                  </igx-icon>
+                  <span>View Details</span>
+                </button>
+              </ng-container>
+            </igx-card-actions>
+          </igx-card>
+          <igx-card class="used-car-1">
+            <igx-card-media height="200px" class="media-content">
+              <img src="/assets/Auto%20generated%20image%20for%209945bc73-772a-476b-89ee-c42452f564e8-f776ba07-ad5d-410e-98e5-222422b874f8.png" alt="" class="image" />
+            </igx-card-media>
+            <igx-card-header>
+              <h3 igxCardHeaderTitle>
+                Compact Hatchback
+              </h3>
+              <h5 igxCardHeaderSubtitle>
+                2021 Compact Hatchback
+              </h5>
+            </igx-card-header>
+            <igx-card-content class="body-content">
+              <div class="column-layout used-car-1-content">
+                <p class="content">
+                  $21,000
+                </p>
+                <div class="row-layout used-car-1-details">
+                  <igx-icon class="mileage-icon-1">
+                    speed
+                  </igx-icon>
+                  <p class="ig-typography__body-2 content">
+                    38,000 km
+                  </p>
+                </div>
+              </div>
+            </igx-card-content>
+            <igx-card-actions class="actions-content">
+              <ng-container igxStart>
+                <button igxButton="flat" type="button" class="view-details-button-1">
+                  <igx-icon>
+                    info
+                  </igx-icon>
+                  <span>View Details</span>
+                </button>
+              </ng-container>
+            </igx-card-actions>
+          </igx-card>
+          <igx-card class="used-car-1">
+            <igx-card-media height="200px" class="media-content">
+              <img src="/assets/Auto%20generated%20image%20for%201acf502d-66bd-4a37-af9c-2538dbf6106c-3d267d58-2d09-41d9-b6bb-d7f6b4fcadc8.png" alt="" class="image" />
+            </igx-card-media>
+            <igx-card-header>
+              <h3 igxCardHeaderTitle>
+                Luxury Sedan
+              </h3>
+              <h5 igxCardHeaderSubtitle>
+                2017 Luxury Sedan
+              </h5>
+            </igx-card-header>
+            <igx-card-content class="body-content">
+              <div class="column-layout used-car-1-content">
+                <p class="content">
+                  $35,000
+                </p>
+                <div class="row-layout used-car-1-details">
+                  <igx-icon class="mileage-icon-1">
+                    speed
+                  </igx-icon>
+                  <p class="ig-typography__body-2 content">
+                    48,000 km
+                  </p>
+                </div>
+              </div>
+            </igx-card-content>
+            <igx-card-actions class="actions-content">
+              <ng-container igxStart>
+                <button igxButton="flat" type="button" class="view-details-button-1">
+                  <igx-icon>
+                    info
+                  </igx-icon>
+                  <span>View Details</span>
+                </button>
+              </ng-container>
+            </igx-card-actions>
+          </igx-card>
+          <igx-card class="used-car-1">
+            <igx-card-media height="200px" class="media-content">
+              <img src="/assets/Auto%20generated%20image%20for%20ea8e13ad-8d60-455a-8fff-8b2385d8f197-02a85fac-8162-473c-a4e4-47b4f7fd11a6.png" alt="" class="image" />
+            </igx-card-media>
+            <igx-card-header>
+              <h3 igxCardHeaderTitle>
+                Sport Coupe
+              </h3>
+              <h5 igxCardHeaderSubtitle>
+                2019 Sport Coupe
+              </h5>
+            </igx-card-header>
+            <igx-card-content class="body-content">
+              <div class="column-layout used-car-1-content">
+                <p class="content">
+                  $42,000
+                </p>
+                <div class="row-layout used-car-1-details">
+                  <igx-icon class="mileage-icon-1">
+                    speed
+                  </igx-icon>
+                  <p class="ig-typography__body-2 content">
+                    25,000 km
+                  </p>
+                </div>
+              </div>
+            </igx-card-content>
+            <igx-card-actions class="actions-content">
+              <ng-container igxStart>
+                <button igxButton="flat" type="button" class="view-details-button-1">
+                  <igx-icon>
+                    info
+                  </igx-icon>
+                  <span>View Details</span>
+                </button>
+              </ng-container>
+            </igx-card-actions>
+          </igx-card>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

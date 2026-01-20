@@ -1,0 +1,200 @@
+:host {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 0;
+}
+.main-navigation-bar {
+  --igx-navbar-text-color: var(--ig-surface-500-contrast);
+  --igx-navbar-background: var(--ig-surface-500);
+  z-index: 1;
+  position: sticky;
+  width: 100%;
+  min-width: 100%;
+  max-width: 100%;
+}
+.main-navigation-drawer {
+  min-width: min-content;
+  min-height: 0;
+  max-width: 280px;
+  flex-shrink: 0;
+}
+.main-view-container {
+  overflow: auto;
+  position: relative;
+  min-width: 0;
+  min-height: 0;
+  flex-grow: 1;
+}
+.navbar-content {
+  gap: 1rem;
+}
+.row-layout {
+  display: flex;
+}
+.navigation-brand {
+  justify-content: flex-start;
+  align-items: center;
+  align-content: flex-start;
+  gap: 8px;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+}
+.main-content-area {
+  justify-content: flex-start;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 0;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+  flex-grow: 1;
+  flex-shrink: 0;
+}
+.column-layout {
+  display: flex;
+  flex-direction: column;
+}
+.main-footer {
+  background-color: var(--ig-surface-50);
+  justify-content: flex-start;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 0;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.footer-content {
+  justify-content: center;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 0;
+  position: relative;
+  padding: 32px;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.footer-inner {
+  background-color: transparent;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  align-content: flex-start;
+  gap: 32px;
+  position: relative;
+  min-width: 320px;
+  max-width: 1400px;
+}
+.company-info {
+  justify-content: flex-start;
+  align-items: flex-start;
+  align-content: flex-start;
+  gap: 16px;
+  position: relative;
+  min-width: 240px;
+  flex-grow: 1;
+  flex-basis: 0;
+}
+.company-logo {
+  justify-content: flex-start;
+  align-items: center;
+  align-content: flex-start;
+  gap: 8px;
+  position: relative;
+  height: max-content;
+  min-width: min-content;
+  flex-shrink: 0;
+}
+.social-links {
+  justify-content: flex-start;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 4px;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.customer-support-row {
+  justify-content: flex-start;
+  align-items: center;
+  align-content: flex-start;
+  gap: 8px;
+  position: relative;
+  height: max-content;
+  min-width: max-content;
+  flex-shrink: 0;
+}
+.copyright-row {
+  border-color: var(--ig-gray-400);
+  border-width: 1px 0px 0px;
+  border-style: solid;
+  justify-content: center;
+  align-items: center;
+  align-content: flex-start;
+  gap: 0;
+  position: relative;
+  padding: 0 32px;
+  min-width: max-content;
+  min-height: 64px;
+  flex-grow: 1;
+  flex-shrink: 0;
+}
+.car-icon {
+  --size: 24px;
+  font-size: 24px;
+  width: 24px;
+  height: 24px;
+  min-width: max-content;
+}
+.content {
+  height: max-content;
+  min-width: min-content;
+}
+.car-logo-icon {
+  --size: 24px;
+  font-size: 24px;
+  width: 24px;
+  height: 24px;
+  color: var(--ig-gray-600);
+  min-width: max-content;
+}
+.company-name {
+  color: var(--ig-gray-900);
+  height: max-content;
+  min-width: min-content;
+}
+.content_2 {
+  color: var(--ig-gray-700);
+  height: max-content;
+  min-width: min-content;
+}
+.mail-icon {
+  --size: 18px;
+  font-size: 18px;
+  width: 18px;
+  height: 18px;
+  color: var(--ig-gray-600);
+  min-width: max-content;
+}
+.customer-support-link {
+  color: var(--ig-gray-700);
+  height: max-content;
+  min-width: min-content;
+  flex-shrink: 0;
+}
+.home-nav-button {
+  --ig-size: var(--ig-size-medium);
+  height: max-content;
+}
+.locale-switcher {
+  height: max-content;
+  min-width: min-content;
+}
